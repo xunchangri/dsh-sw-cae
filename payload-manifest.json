@@ -1,0 +1,358 @@
+{
+  "schema": "dsh-sw-cae.payload-manifest.v1",
+  "generatedAt": "2026-12-25T04:12:00Z",
+  "source": "D:\\my-study-system\\sw-exam",
+  "fileCount": 70,
+  "files": [
+    {
+      "path": "host/cae_doctor.py",
+      "sha256": "91027ada8b568541880f9f0234f2263018773dfd306761f9a941192e076d7d66",
+      "bytes": 3834
+    },
+    {
+      "path": "host/cae_host.py",
+      "sha256": "6f3e09b520f70ae13d7810e29a806b3f4a657c4515fd92d131477af8f5bd0856",
+      "bytes": 6070
+    },
+    {
+      "path": "host/run_cae_fea.py",
+      "sha256": "dcfb27b59bae7db28b4eed73944e962bf6fe30ffe0159489c7676a16df1fad5e",
+      "bytes": 2752
+    },
+    {
+      "path": "host/run_cae_interference.py",
+      "sha256": "e93d06d213734f50a87c4acd9a53998c800b776b9b0e3d1884c22debc726107a",
+      "bytes": 1695
+    },
+    {
+      "path": "host/run_cae_motion.py",
+      "sha256": "cbd155060d837ec7c770b05067de306a31e8429a996235c6bf4b8406f67d67e8",
+      "bytes": 2605
+    },
+    {
+      "path": "host/run_cae_probe.py",
+      "sha256": "0680a48aac91a2ca8a65fe5bf515231e63af624271f20c302182e0e9ea19a62f",
+      "bytes": 4342
+    },
+    {
+      "path": "host/run_cae_strength.py",
+      "sha256": "126fb48d300a24e629b6593425c1eccbb00ba5324f36ee9f5eb2becb32509a2b",
+      "bytes": 658
+    },
+    {
+      "path": "host/run_cae_whatif.py",
+      "sha256": "88550f1455c9181cea0700c38e806bd219d24cf13705a40cd1e82c1e9108c110",
+      "bytes": 3506
+    },
+    {
+      "path": "host/swexam.py",
+      "sha256": "cbb282c0375bc4c1ae3f2be9087423b0cc44b8817581c1ae878131fa4070e38f",
+      "bytes": 29760
+    },
+    {
+      "path": "swcae/__init__.py",
+      "sha256": "b7c57f6b1a76479db1729350680b2dac4569981106f5545d991a1b403677be37",
+      "bytes": 153
+    },
+    {
+      "path": "swcae/__main__.py",
+      "sha256": "3a3de631e738181a345e63771bb0e5dcf0233ab4314f2293c9a2b3497eb40839",
+      "bytes": 88
+    },
+    {
+      "path": "swcae/adapters/__init__.py",
+      "sha256": "5c92456671623726b6176fd28bb004fc190c2e410fe36283849257283a642cb5",
+      "bytes": 146
+    },
+    {
+      "path": "swcae/adapters/base.py",
+      "sha256": "16d7e196939f88fc36594cf7fe7eeb55d2100b6bd4ced522d00bc764bb089582",
+      "bytes": 2137
+    },
+    {
+      "path": "swcae/adapters/meshes.py",
+      "sha256": "fdf27f9cfc5af807f0c8229e6cf6fa546d7ef1f2c0a63aa485604b3b5a25dae0",
+      "bytes": 1833
+    },
+    {
+      "path": "swcae/adapters/mock.py",
+      "sha256": "1bb9a0b5af8b7e3ed99c0fbed6fe8dd11d9114e888adf6050432a21be53dd735",
+      "bytes": 2395
+    },
+    {
+      "path": "swcae/adapters/solidworks.py",
+      "sha256": "8a8f026ace5b71ffe3501a0be53997d3352c470f22c96fd5b033f08d4deb79db",
+      "bytes": 18445
+    },
+    {
+      "path": "swcae/adapters/sw_math.py",
+      "sha256": "b424f319ce3a68a66f30b38a049209d5922619b560efda41bd0ae26ee8bbfb19",
+      "bytes": 1057
+    },
+    {
+      "path": "swcae/adapters/workspace.py",
+      "sha256": "c5df078e7e496da620f318842496f776b958c23ef77ff8ab9a909bd90635b2b8",
+      "bytes": 1399
+    },
+    {
+      "path": "swcae/analysis/__init__.py",
+      "sha256": "16acc2a6ffb0ddbfe7828185f5e6a6e3609f7ef753ff812efd774c87d49d0603",
+      "bytes": 108
+    },
+    {
+      "path": "swcae/analysis/fea/__init__.py",
+      "sha256": "441031affb0c25c92c7a6a07f226d191f034707a1b2d0617d286e882b5e14cb3",
+      "bytes": 911
+    },
+    {
+      "path": "swcae/analysis/fea/analytic.py",
+      "sha256": "8af76714dca3a83343b747e97bdf61b5e143b8fa791e041a5b2e4545290bdd98",
+      "bytes": 4025
+    },
+    {
+      "path": "swcae/analysis/fea/frame.py",
+      "sha256": "923ae321c0abb52792035ca0c5202c54f38bd7847ce4bdbfe37a5b08b2432c68",
+      "bytes": 11321
+    },
+    {
+      "path": "swcae/analysis/fea/linalg.py",
+      "sha256": "c054d919c463bb42f0fd6e78e8aa01d36c23d6824831fa0b841e78fb6429c7ed",
+      "bytes": 3435
+    },
+    {
+      "path": "swcae/analysis/fea/section.py",
+      "sha256": "e8b1cb9a969d0ae4279075c87a99a0d44fb074c7d06f581916cb4acef7c91673",
+      "bytes": 1392
+    },
+    {
+      "path": "swcae/analysis/fea/shaft.py",
+      "sha256": "fbd03328e79f456a7eab80b53f03e69c6c48199465ee93474da5b7181367fff4",
+      "bytes": 7633
+    },
+    {
+      "path": "swcae/analysis/interference.py",
+      "sha256": "f51143f1fc244e0cd3c5933762ee231c6f3dfb09f01a0c307d9fa85d366d8166",
+      "bytes": 10891
+    },
+    {
+      "path": "swcae/analysis/kinematics.py",
+      "sha256": "575f3d6acf717db2fea00c809cad00ac13fa67fe7297abeef759b7fabf400173",
+      "bytes": 10626
+    },
+    {
+      "path": "swcae/analysis/replay.py",
+      "sha256": "13af027dd030f9347658dfbbdcf3658605dbf65c551b024b769586e3facc9462",
+      "bytes": 6628
+    },
+    {
+      "path": "swcae/analysis/strength/__init__.py",
+      "sha256": "cde4a393e94d7b67c3e717746c272de6e72bd0e68fa42edb9e4ec0f10e464f36",
+      "bytes": 1003
+    },
+    {
+      "path": "swcae/analysis/strength/bolt.py",
+      "sha256": "cae13af4ac3dfa89b54a21ce884e9578109760cd1fbbb29454b2b4de1d502378",
+      "bytes": 2958
+    },
+    {
+      "path": "swcae/analysis/strength/key.py",
+      "sha256": "65629919c7c215abbc1799b7772d80c573b3c3617ad3433f4bda694418fed798",
+      "bytes": 1703
+    },
+    {
+      "path": "swcae/analysis/strength/shaft.py",
+      "sha256": "a99f1e45d0271ef7ed71be5adce0dbc3d14012fe0ece66875f7bcb219cc50ee5",
+      "bytes": 3018
+    },
+    {
+      "path": "swcae/analysis/strength/spring.py",
+      "sha256": "d670c54c6c88e091003c8f48af855117e46416d27cdd6a8732fafcda728f1c36",
+      "bytes": 2672
+    },
+    {
+      "path": "swcae/analysis/strength/thread.py",
+      "sha256": "f1854ee9ab64560ed24f3e8e6cb31254548f9594e26ff47e8fcab0e7702f2cc8",
+      "bytes": 2591
+    },
+    {
+      "path": "swcae/analysis/strength/worm.py",
+      "sha256": "775df8f91cd76797be46e2709cdb6f508103d9bd526b6c3ec95a2974580c0e2f",
+      "bytes": 4608
+    },
+    {
+      "path": "swcae/CAE.md",
+      "sha256": "309421a7c5eb3683dde7215bedcd81b53bfb471a112f8e5f960294d0994b3059",
+      "bytes": 5662
+    },
+    {
+      "path": "swcae/cases/__init__.py",
+      "sha256": "6e5b9fb70c1aefaf04da90f24fac81b70937410860ff2bec47078ec6d7a87f35",
+      "bytes": 97
+    },
+    {
+      "path": "swcae/cases/runs.py",
+      "sha256": "8ded27c593806da233e635a9653996aa6dc8b4593e49a6b2af220d6cccb96b29",
+      "bytes": 27772
+    },
+    {
+      "path": "swcae/cases/threading_table.py",
+      "sha256": "51cd4cb3712f87903a82ce18f74ce90338a045fd4606edba7468ee6a88d74888",
+      "bytes": 12992
+    },
+    {
+      "path": "swcae/cases/v1_model.py",
+      "sha256": "113648adede8ccbb4dc2477e20a418bf9551d6e96f070ec3226608dd747596a2",
+      "bytes": 7276
+    },
+    {
+      "path": "swcae/cli.py",
+      "sha256": "f37ed9ba58250dc4437f5cf71f99713107fb7ecb10d41325ebb20ba277543e23",
+      "bytes": 9427
+    },
+    {
+      "path": "swcae/core/__init__.py",
+      "sha256": "fccd29d99880ab5dc77a4b97f3de6da70de3aee2f957fb47ad19d0059b21cf19",
+      "bytes": 123
+    },
+    {
+      "path": "swcae/core/errors.py",
+      "sha256": "ec1fa67dde096a86c182643e033738dd56aaa7cc7d3f307c329ce411d1e666ac",
+      "bytes": 636
+    },
+    {
+      "path": "swcae/core/materials.py",
+      "sha256": "3261fc2e69f4dbe8ac61b9a8780b24617892f36a046a68ad0866d9b7e8544b8a",
+      "bytes": 3187
+    },
+    {
+      "path": "swcae/core/mesh.py",
+      "sha256": "56c71578b6b9fc783fbc8fb2b50e76f1ea08073267b9a5843b3e9ac3279973b6",
+      "bytes": 4710
+    },
+    {
+      "path": "swcae/core/result.py",
+      "sha256": "ca2979dd602dfebf72cc083218c1db96e2eb891c45d848ebc40212ade1d7dc49",
+      "bytes": 6105
+    },
+    {
+      "path": "swcae/core/units.py",
+      "sha256": "3b6c9146608e2930dcc22ea1ebe0c5889a2c66f3c262250d7a94ec09a20cedf8",
+      "bytes": 3482
+    },
+    {
+      "path": "swcae/core/vec.py",
+      "sha256": "ec2f86ec95db57e27d9f4beda374b293858fb5c6bb7025990c2814a559f9009c",
+      "bytes": 4282
+    },
+    {
+      "path": "swcae/geom/__init__.py",
+      "sha256": "183bab1360101ef2f6935722d2c5b543b602b95c4e73d22cb2d7941ec03b6f91",
+      "bytes": 125
+    },
+    {
+      "path": "swcae/geom/broadphase.py",
+      "sha256": "43c6cdfa92aed5b873d0b7001fb7b397a780824b154299ade9579c626edb7e4a",
+      "bytes": 1549
+    },
+    {
+      "path": "swcae/geom/overlap.py",
+      "sha256": "4f732ac6ca28bf2fc2053f53d8f7209bbe20542015bba625db721d2c1a184159",
+      "bytes": 5523
+    },
+    {
+      "path": "swcae/geom/pointmesh.py",
+      "sha256": "9e7f192988158ad9b286b2e4a8103e256e6d0f136340e53309116762f10bd90c",
+      "bytes": 2654
+    },
+    {
+      "path": "swcae/geom/primitives.py",
+      "sha256": "e30757caae110919d9dc68717bc0a945c24f616f59b1de5ceb8d6ee7b31e44cd",
+      "bytes": 3053
+    },
+    {
+      "path": "swcae/geom/stl.py",
+      "sha256": "fb700f33c92e6b15c9433a3cb5758aedb7a4f2762dee8a692affc7cfad757e29",
+      "bytes": 1430
+    },
+    {
+      "path": "swcae/geom/tritri.py",
+      "sha256": "246e22fa5aa30db4776ce5ddd565769fefce11641da78a3e2e1829824e006f3b",
+      "bytes": 3431
+    },
+    {
+      "path": "swcae/report/__init__.py",
+      "sha256": "ed56329f31a9d9e322278507bd4d669c3e348d2ae8bd9a35de940b3bf000e0a1",
+      "bytes": 248
+    },
+    {
+      "path": "swcae/report/model.py",
+      "sha256": "4c3ba39dad7c3bcb6efd8c905f35a24f6e2e5e629ff3164da77c2e155821089c",
+      "bytes": 954
+    },
+    {
+      "path": "swcae/report/render.py",
+      "sha256": "5de17b85b1adf185107bc351e6bfe4441711ba6e20fa81b59584ce8ba45dd751",
+      "bytes": 1579
+    },
+    {
+      "path": "swcae/tests/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "swcae/tests/data/v1_facts_20261225.json",
+      "sha256": "60030a6765f21da58bbfaa192c45eadd56aba6b4305786f20884e9ede448bc71",
+      "bytes": 7159
+    },
+    {
+      "path": "swcae/tests/test_core.py",
+      "sha256": "54eb7e834b2bb96a93767c23d7defaa1c9609c017d4f4794dd0944408a44e481",
+      "bytes": 6001
+    },
+    {
+      "path": "swcae/tests/test_fea.py",
+      "sha256": "54888e92bd6ccb368ed4876bc56a7d51051cfa2b5e5109382bb433956151afe8",
+      "bytes": 10922
+    },
+    {
+      "path": "swcae/tests/test_geom.py",
+      "sha256": "efae89d5916ed555ff4ce77c3f2d678be82ad4e050629fcc87799c44130e40b4",
+      "bytes": 6597
+    },
+    {
+      "path": "swcae/tests/test_interference.py",
+      "sha256": "5cc6648c1657d33c139ed5eb484b3c64366c21702a61daeda09e2268fde42c62",
+      "bytes": 6389
+    },
+    {
+      "path": "swcae/tests/test_kinematics.py",
+      "sha256": "f66ef033cb80f94ffeea429e16ce389ae47ba730c96a608180e09aacc353dff1",
+      "bytes": 6879
+    },
+    {
+      "path": "swcae/tests/test_mock_adapters.py",
+      "sha256": "458087c7943aad2b5adda8d892f2359274117bd0f46d6c95be428716129acb64",
+      "bytes": 6644
+    },
+    {
+      "path": "swcae/tests/test_report.py",
+      "sha256": "f7031ba142e70b4719ded7f8d27bbe1bf438dc577e5d806143448db4d0274b58",
+      "bytes": 4263
+    },
+    {
+      "path": "swcae/tests/test_solidworks_offline.py",
+      "sha256": "6ba666d52895baa7346b3fc0b3de4e486284e5df974e6d69b36e6838cfccd5f2",
+      "bytes": 15292
+    },
+    {
+      "path": "swcae/tests/test_strength.py",
+      "sha256": "b55bf569a8df1a86cdc4d36517a8944219b85d7efb08142526d2af2fa371d56e",
+      "bytes": 8804
+    },
+    {
+      "path": "swcae/tests/test_v1_model.py",
+      "sha256": "7bfe2990548e23d6817bfc5c91f6f5319c4af72c04a468ef706a223928386494",
+      "bytes": 6620
+    }
+  ]
+}

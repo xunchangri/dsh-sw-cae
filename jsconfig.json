@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "allowJs": true,
+    "noEmit": true,
+    "strict": true,
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "types": ["node"],
+    "skipLibCheck": true
+  },
+  "files": [
+    "index.js",
+    "lib/config.js",
+    "lib/protocol.js",
+    "lib/runner.js",
+    "lib/skilldoc.js",
+    "lib/skill/index.js",
+    "tests/config.test.mjs",
+    "tests/package.test.mjs",
+    "tests/protocol.test.mjs",
+    "tests/runner.test.mjs"
+  ]
+}

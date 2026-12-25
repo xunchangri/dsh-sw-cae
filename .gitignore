@@ -1,0 +1,18 @@
+# dependencies / local type-check tooling (npm install --no-save typescript @types/node)
+node_modules/
+package-lock.json
+
+# build outputs (release assets are attached to GitHub Releases, not committed)
+dist/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+*.log

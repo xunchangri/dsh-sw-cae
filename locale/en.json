@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SolidWorks CAE toolkit",
+    "description": "Deterministic tools for interference checks, kinematic pose replay, 1D FEA and analytical strength checks, with a bundled sw-cae skill so any model follows the same verified workflow.",
+    "detail": "docs/DETAIL.md"
+  }
+}

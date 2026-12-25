@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SolidWorks CAE 工具包",
+    "description": "用确定性工具做干涉检查、运动学位姿回放、一维有限元和解析强度校核；附带 sw-cae 技能，换模型也能按同样流程使用。",
+    "detail": "docs/DETAIL.md"
+  }
+}

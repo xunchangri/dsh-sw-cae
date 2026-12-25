@@ -1,0 +1,9 @@
+# dsh-sw-cae — SolidWorks CAE tools + bundled skill.
+# Row 1 registers six model-facing tools. Row 2 registers the `sw-cae` skill provider and one short system-prompt nudge.
+# Config keys (all optional): python, assembly, outputDir, extraPythonPath, timeoutSec. Empty = auto-detect.
+- insert:
+    - id: sw-cae
+      name: dsh-sw-cae
+      config: {}
+    - id: sw-cae-skill
+      name: "dsh-sw-cae/skill"
